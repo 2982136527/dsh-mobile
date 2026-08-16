@@ -29,5 +29,9 @@
     "plugin",
     "mobile",
     "responsive"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2982136527/dsh-mobile.git"
+  }
 }
