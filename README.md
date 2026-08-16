@@ -53,3 +53,18 @@ the new boot graph.
 - The rail (New Session / workspace icons / Settings) stays in-flow at 56px —
   the expanded drawer is what overlays.
 - Everything is scoped to `max-width: 720px`; desktop is untouched.
+
+## Install from GitHub
+
+```bash
+cd ~/.dsh/profiles/web
+pnpm add git+https://github.com/<账号>/dsh-mobile.git
+```
+
+Then append to `cordis.patch.yml`:
+
+```yaml
+- insert:
+    - id: dsh-mobile
+      name: dsh-mobile
+```
