@@ -58,7 +58,7 @@ the new boot graph.
 
 ```bash
 cd ~/.dsh/profiles/web
-pnpm add git+https://github.com/<账号>/dsh-mobile.git
+pnpm add git+https://github.com/2982136527/dsh-mobile.git
 ```
 
 Then append to `cordis.patch.yml`:
